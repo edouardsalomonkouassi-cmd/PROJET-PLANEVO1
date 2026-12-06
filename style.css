@@ -1,3 +1,6 @@
+/*CODE CSS DE L'ENSEMBLE DES FICHIERS HTML DU PROJET : PLANEVO*/
+
+
 /*Premier page intitulée : Page de garde*/
 
 .Body1{
@@ -30,8 +33,8 @@
 .evo1{
   animation: bounce 2s infinite;
 }@keyframes bounce{
-    100% {transform: translateY(0);}
-  100% {transform: translateY(-30px);}
+    from {transform: translateY(0);}
+  to {transform: translateY(-30px);}
 }
 .evo2{
     color: white;
@@ -47,9 +50,8 @@
     font-size: 30px;
     font-style: bold;
     padding: 20px;
-    border-radius: corner 75%;
-    border-radius: 2em;
-    
+    border-radius: 75%;
+    border-radius: 2em; 
 }
 .evo3:hover {
   transform: scale(1.15);
@@ -90,7 +92,7 @@
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main2A{
@@ -103,7 +105,7 @@
     padding-right: 20px;
     padding-top: 10px;
     padding-bottom: 10px;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main2A:hover {
@@ -111,6 +113,7 @@
 }
 
 /*Troisieme page : Menu général*/
+
 .Body3{
     display: grid;
     grid-template-rows: 1fr 6fr;
@@ -118,6 +121,8 @@
     background-image : url(images/fond_principal_2.jpg);
     background-size: cover; 
     gap : 50px;
+    width: 1440px;
+    height: 1024px;
 }
 .Header3 {
     display:flex;
@@ -129,79 +134,83 @@
     border-top: 1rem solid;
     border-top-color: black;
 }
-
-
-
 .Main3{
+    
     display: grid;
     background-color : #D1E18A;
     background-size: cover;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
-    width: 1200px;
+    width: 1368px;
+    height: 787px;
     margin: 20px;
     justify-self: center;
     justify-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
 
 }
-
 #Main3X{
     grid-row: span 2;
 }
-
 #Main3A{
     background-image: url(images/img_algues.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    width: 1200px;
+    width: 418px;
+    height: 200px;
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main3B{
     background-image: url(images/img_mousse.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    width: 1200px;
+    width: 418px;
+    height: 200px;
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main3C{
     background-image: url(images/img_fougeres.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    width: 1200px;
+    width: 418px;
+    height: 200px;
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main3D{
     background-image: url(images/img_conifere.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    width: 1200px;
+    width: 418px;
+    height: 200px;
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main3E{
     background-image: url(images/icon_graminées.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    width: 1200px;
+    width: 418px;
+    height: 200px;
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
+    border-radius: 75%;
     border-radius: 2em; 
 }
 #Main3F{
@@ -209,17 +218,16 @@
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    width: 1200px;
+    width: 418px;
+    height: 200px;
     justify-self: center;
     justify-content: flex-end;
     align-items: flex-end;
-    border-radius: corner 75%;
-    border-radius: 2²em; 
+    border-radius: 75%;
+    border-radius: 2em; 
 }
 
-
-
-/*Quatrieme page*/
+/*Quatrieme page :  elle est destinée a la présentation des algues*/
 
 .Body4{
     display: grid;
@@ -240,14 +248,16 @@
     border-top-color: black;
 }
 
+/*Cinquieme page :  elle est destinée a la présentation des mousses*/
+
 .Body5{
     display: grid;
     grid-template-rows: 1fr 6fr;
     background: no-repeat;
     background-image : url(images/fond_principal_2.jpg);
     background-size: cover; 
-    gap : 50px;}
-
+    gap : 50px;
+}
 .Header5 {
     display:flex;
     justify-content: space-between;
@@ -259,14 +269,16 @@
     border-top-color: black;
 }
 
+/*Sixieme page :  elle est destinée a la présentation des fourgeres*/
+
 .Body6{
     display: grid;
     grid-template-rows: 1fr 6fr;
     background: no-repeat;
     background-image : url(images/fond_principal_2.jpg);
     background-size: cover; 
-    gap : 50px;}
-
+    gap : 50px;
+}
 .Header6 {
     display:flex;
     justify-content: space-between;
@@ -278,14 +290,16 @@
     border-top-color: black;
 }
 
+/*Septieme page :  elle est destinée a la présentation des coniferes*/
+
 .Body7{
     display: grid;
     grid-template-rows: 1fr 6fr;
     background: no-repeat;
     background-image : url(images/fond_principal_2.jpg);
     background-size: cover; 
-    gap : 50px;}
-
+    gap : 50px;
+}
 .Header7 {
     display:flex;
     justify-content: space-between;
@@ -297,14 +311,16 @@
     border-top-color: black;
 }
 
+/*Huitieme page :  elle est destinée a la présentation des graminées*/
+
 .Body8{
     display: grid;
     grid-template-rows: 1fr 6fr;
     background: no-repeat;
     background-image : url(images/fond_principal_2.jpg);
     background-size: cover; 
-    gap : 50px;}
-
+    gap : 50px;
+}
 .Header8 {
     display:flex;
     justify-content: space-between;
@@ -316,14 +332,16 @@
     border-top-color: black;
 }
 
+/*Neuvieme page :  elle est destinée a la présentation des dicotyledones*/
+
 .Body9{
     display: grid;
     grid-template-rows: 1fr 6fr;
     background: no-repeat;
     background-image : url(images/fond_principal_2.jpg);
     background-size: cover; 
-    gap : 50px;}
-
+    gap : 50px;
+}
 .Header9 {
     display:flex;
     justify-content: space-between;
